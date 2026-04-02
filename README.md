@@ -1,1 +1,2 @@
-https://wafaa-kh-prog.github.io/gym/
+https://wafaa-kh-prog.github.io/gym-management-system/
+
